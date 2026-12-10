@@ -1,0 +1,8 @@
+      BASIC LOGIN PAGE 
+
+it will be a basic login page 
+we will stote username and password.
+store it ussing session
+redirect user to welcome page when login in successfull
+logout 
+
